@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fees and scholarships | ISBAT Digital University</title>
+<meta name="description" content="Programme fees, payment options and scholarships at ISBAT Digital University.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="site.css"></head>
+<body data-nav="fees"><div id="shell-top"></div>
+<main id="main">
+<div class="w crumb"><a href="index.html">Home</a><span>/</span>Fees &amp; scholarships</div>
+<div class="pg one"><div class="w"><div><p class="num" style="margin:0">Fees &amp; scholarships</p><h1>Clear costs, no hidden steps.</h1><p class="in">Every programme page shows the full fee, what it covers and how to pay. <span class="tbc">currency TBC</span></p></div></div></div>
+
+<figure class="band"><img src="img/library-students.jpg" width="1600" height="1066" alt="Students in a bright hallway checking a laptop and a folder" loading="lazy"></figure>
+<section style="padding-top:56px"><div class="w two">
+<div class="side"><span class="num">01</span><h2 style="font-size:32px">Programme fees</h2></div>
+<div><table class="ft"><thead><tr><th>Programme</th><th>Length</th><th>Fee</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="note">Fees are indicative until confirmed by the university. <span class="tbc">effective date TBC</span></p></div></div></section>
+
+<section class="alt"><div class="w two">
+<div class="side"><span class="num">02</span><h2 style="font-size:32px">What is included</h2></div>
+<dl class="ledger">
+<div><dt>Tuition</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Learning materials</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Registration and exam fees</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Campus sessions</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Not included</dt><dd><span class="tbc">TBC</span></dd></div>
+</dl></div></section>
+
+<section><div class="w two">
+<div class="side"><span class="num">03</span><h2 style="font-size:32px">Paying</h2></div>
+<ol class="steps-l">
+<li><div><h3>Choose a payment plan</h3><p>Pay in full or in instalments. <span class="tbc">plans TBC</span></p></div></li>
+<li><div><h3>Pay securely</h3><p>Accepted methods will be listed here. <span class="tbc">methods TBC</span></p></div></li>
+<li><div><h3>Keep your receipt</h3><p>Every payment is recorded against your student record.</p></div></li>
+</ol></div></section>
+
+<section class="alt"><div class="w two">
+<div class="side"><span class="num">04</span><h2 style="font-size:32px">Scholarships</h2></div>
+<div class="prose"><p>We want money to be a smaller barrier. Scholarship categories, criteria and deadlines will be published here once confirmed.</p>
+<dl class="ledger" style="margin-top:24px"><div><dt>Categories</dt><dd><span class="tbc">TBC</span></dd></div><div><dt>Who can apply</dt><dd><span class="tbc">TBC</span></dd></div><div><dt>How to apply</dt><dd><span class="tbc">TBC</span></dd></div><div><dt>Deadline</dt><dd><span class="tbc">TBC</span></dd></div></dl>
+<p class="note">Refunds: see the <a href="legal.html?p=refunds" class="lnk">refund policy</a>.</p></div></div></section>
+
+<section class="cta"><div class="w"><h2>Not sure what you can afford? Ask an advisor.</h2><div style="display:flex;gap:28px;align-items:center"><a class="btn" href="contact.html#enquire">Talk to an advisor</a></div></div></section>
+</main>
+<div id="shell-foot"></div>
+<script src="programmes.js"></script><script src="shell.js"></script>
+<script>
+document.getElementById('rows').innerHTML=Object.keys(window.PROGRAMMES).map(function(k){var p=window.PROGRAMMES[k];return '<tr><th><a href="programme.html?p='+k+'" style="text-decoration:none">'+p.short+'</a></th><td>'+p.semesters.length+' semesters</td><td><span class="tbc">TBC</span></td></tr>'}).join('')+'<tr><th>Certificate programmes</th><td><span class="tbc">TBC</span></td><td><span class="tbc">TBC</span></td></tr>';
+</script>
+</body></html>

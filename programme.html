@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programme | ISBAT Digital University</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.crumb{font-size:13px;color:var(--muted);padding:22px 0 0}.crumb a{text-decoration:none}.crumb a:hover{color:var(--accent)}.crumb span{margin:0 8px}
+.ph-head{padding:28px 0 56px}
+.ph-head .w{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:end}
+.ph-head h1{font-size:52px;letter-spacing:-.025em;margin:14px 0 20px}
+.ph-head p.in{font-size:19px;color:#34334d;max-width:46ch;margin-bottom:30px}
+.ph-head .acts{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.key{border-top:2px solid var(--ink)}
+.key div{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.key dt{font-size:13px;color:var(--muted)}.key dd{font:400 19px var(--serif)}.key dd small{display:block;font:400 12px var(--sans);color:var(--muted)}
+.two{display:grid;grid-template-columns:3fr 9fr;gap:56px}
+.prose p{max-width:62ch;margin-bottom:16px;font-size:17px}
+.prose ul{margin:0 0 16px 20px;max-width:60ch}.prose li{margin-bottom:6px}
+.sems{display:flex;border-bottom:1px solid var(--rule);margin-bottom:24px;flex-wrap:wrap}
+.sems button{background:none;border:0;padding:12px 22px 12px 0;margin-right:22px;font:600 15px var(--sans);color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px}
+.sems button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--amber)}
+.spec-pick{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 22px;padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);align-items:baseline}
+.spec-pick[hidden]{display:none}
+.spec-pick>span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.spec-pick button{background:none;border:0;font:500 15px var(--sans);color:var(--ink);cursor:pointer;padding:2px 0;border-bottom:2px solid transparent}
+.spec-pick button[aria-pressed=true]{color:var(--accent);border-bottom-color:var(--amber);font-weight:600}
+.ut{width:100%;border-collapse:collapse;font-size:15px}
+.ut th,.ut td{text-align:left;padding:13px 12px 13px 0;border-bottom:1px solid var(--rule);font-weight:400;vertical-align:top}
+.ut thead th{font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink)}
+.ut td.cd{color:var(--muted);width:110px;font-variant-numeric:tabular-nums}.ut td.cr{width:70px}.ut td.ty{width:110px;color:var(--muted)}
+.ut tr.sp td:nth-child(2)::after,.ut tr.el td:nth-child(2)::after{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-top:2px}
+.ut tr.sp td:nth-child(2)::after{content:"Specialisation"}.ut tr.el td:nth-child(2)::after{content:"Elective"}
+.semtot{margin-top:14px;font-size:14px;color:var(--muted)}
+.note{margin-top:22px;font-size:14px;color:var(--muted);max-width:62ch;padding-left:16px;border-left:3px solid var(--amber)}
+.stick{position:fixed;left:0;right:0;top:0;background:var(--ink);color:#fff;z-index:40;transform:translateY(-100%);transition:transform .25s}
+.stick.on{transform:none}
+.stick .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.stick b{font:400 20px var(--serif)}
+.stick .btn{background:var(--amber);color:var(--ink);padding:10px 20px}
+.other{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.other a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding-top:14px}
+.other a:hover h3{color:var(--accent)}
+.other small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.other h3{font-size:20px;margin-top:4px}
+@media(max-width:900px){.ph-head .w,.two{grid-template-columns:1fr;gap:32px}.ph-head h1{font-size:36px}.stick b{font-size:16px}.ut td.cd,.ut td.ty{display:none}.ut thead th:nth-child(1),.ut thead th:nth-child(4){display:none}.other{grid-template-columns:1fr}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stick" id="stick" aria-hidden="true"><div class="w"><b id="stk"></b><a class="btn" href="#enquire" tabindex="-1">Apply now</a></div></div>
+<div class="util"><div class="w"><a href="#">Student Login</a><a href="contact.html">Contact</a></div></div>
+<header class="main"><div class="w bar" id="bar">
+<a class="mark" href="index.html"><b>ISBAT</b><span>Digital University</span></a>
+<nav aria-label="Main"><a href="index.html#programmes" aria-current="page">Programmes</a><a href="how-it-works.html">How it works</a><a href="fees.html">Fees &amp; scholarships</a><a href="about.html">About</a></nav>
+<a class="btn hot" href="#enquire">Apply now</a>
+<button class="mbtn" aria-expanded="false" aria-controls="bar" onclick="var b=document.getElementById('bar');this.setAttribute('aria-expanded',b.classList.toggle('open'))">Menu</button>
+</div></header>
+<main id="main">
+<div class="w crumb"><a href="index.html">Home</a><span>/</span><a href="index.html#programmes">Programmes</a><span>/</span><em id="cr" style="font-style:normal"></em></div>
+<div class="ph-head" id="top"><div class="w">
+<div><p class="num" style="margin:0" id="lvl"></p><h1 id="h1"></h1><p class="in" id="intro"></p>
+<div class="acts"><a class="btn hot" href="#enquire">Apply now</a><a class="lnk" id="bro" href="#" hidden>Download brochure</a></div></div>
+<dl class="key" id="key"></dl></div></div>
+<figure class="band"><img id="band" width="1200" height="400" alt="" fetchpriority="high"></figure>
+
+<section><div class="w two">
+<div class="side"><span class="num">01</span><h2 style="font-size:32px">Overview</h2></div>
+<div class="prose"><div id="ov"></div>
+<h3 style="font-size:22px;margin:28px 0 10px">Who it is for</h3><ul id="who"></ul>
+<p class="note">Entry requirements: <span class="tbc">TBC</span></p></div></div></section>
+
+<section style="background:var(--paper2)"><div class="w two">
+<div class="side"><span class="num">02</span><h2 style="font-size:32px">Curriculum</h2><p id="curp"></p></div>
+<div>
+<div class="sems" role="tablist" aria-label="Semester" id="sems"></div>
+<div class="spec-pick" id="specpick" hidden><span>Specialisation</span></div>
+<table class="ut"><thead><tr><th>Code</th><th>Unit</th><th>Credits</th><th>Type</th></tr></thead><tbody id="units"></tbody></table>
+<p class="semtot" id="semtot"></p>
+<p class="note">Unit lists are indicative and may change before each intake. <span class="tbc">Approved syllabus date TBC</span></p>
+</div></div></section>
+
+<section><div class="w two">
+<div class="side"><span class="num">03</span><h2 style="font-size:32px">How you learn</h2></div>
+<div class="prose" id="learn"></div></div>
+<div class="w"><figure class="wide"><img id="side" width="1200" height="400" alt="" loading="lazy"><figcaption id="sidecap"></figcaption></figure></div></section>
+
+<section style="background:var(--paper2)"><div class="w two">
+<div class="side"><span class="num">04</span><h2 style="font-size:32px">Fees &amp; how to apply</h2></div>
+<div>
+<table class="ft"><thead><tr><th>Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
+<tr><th>Programme fee</th><td><span class="tbc">TBC</span></td><td><span class="tbc">what is included TBC</span></td></tr>
+<tr><th>Payment options</th><td colspan="2"><span class="tbc">instalments TBC</span></td></tr>
+<tr><th>Scholarships</th><td colspan="2"><span class="tbc">criteria TBC</span></td></tr></tbody></table>
+<ol class="prose" style="margin:32px 0 0 20px;max-width:60ch"><li>Send an enquiry using the form below.</li><li>An advisor confirms eligibility<span id="speclink"></span>.</li><li>Submit documents and pay the first instalment, with your advisor's help.</li></ol>
+</div></div></section>
+
+<section id="enquire"><div class="w faq-grid">
+<div><span class="num">05</span><h2 style="font-size:38px;margin-bottom:24px" id="faqh"></h2><div id="faq"></div></div>
+<form class="enq" id="enq" novalidate>
+<h2 id="enqh"></h2><p class="sub">Tell us about you and an advisor will contact you. <span class="tbc" style="color:#F59E0B">reply time TBC</span></p>
+<label for="n">Full name</label><input id="n" name="name" autocomplete="name" required>
+<label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
+<label for="p">Phone or WhatsApp, with country code</label><input id="p" name="phone" type="tel" autocomplete="tel" required>
+<label for="c">Country</label><select id="c" name="country" required><option value="">Select</option><option>Kenya</option><option>Nigeria</option><option>Ghana</option><option>Uganda</option><option>South Africa</option><option>United Arab Emirates</option><option>Brazil</option><option>Other</option></select>
+<label for="g">Programme</label><select id="g" name="programme"></select>
+<div id="sw"><label for="s">Specialisation of interest</label><select id="s" name="specialisation"><option value="">Not sure yet</option></select></div>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="ck"><input type="checkbox" required> I agree to be contacted about my enquiry by email, phone or WhatsApp.</label>
+<button class="btn hot" type="submit">Send application enquiry</button><p class="note" style="margin-top:14px">Review prototype: submissions are not saved or sent yet.</p>
+<div class="ok" id="ok" role="status">Thank you. An advisor will be in touch. (Prototype: nothing was sent.)</div>
+</form></div></section>
+
+<section style="background:var(--paper2)"><div class="w"><span class="num">06</span><h2 style="font-size:32px;margin-bottom:24px">Other programmes</h2><div class="other" id="other"></div></div></section>
+</main>
+<footer><div class="w"><div class="cols">
+<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online degrees with campus behind them.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>
+<div><h4>Programmes</h4><a href="index.html#programmes">Bachelor's</a><a href="index.html#programmes">Master's</a><a href="certificates.html">Certificates</a></div>
+<div><h4>University</h4><a href="about.html#accreditation">Recognition</a><a href="fees.html">Fees</a><a href="contact.html">Contact</a></div>
+<div><h4>Legal</h4><a href="legal.html?p=privacy">Privacy</a><a href="legal.html?p=terms">Terms</a><a href="legal.html?p=refunds">Refunds</a><a href="legal.html?p=cookies">Cookies</a><a href="legal.html?p=academic">Academic policies</a></div>
+</div><p class="cp">© ISBAT Digital University. All rights reserved.</p></div></footer>
+<a class="wa" href="https://wa.me/[WHATSAPP_NUMBER]">WhatsApp us</a>
+<script src="programmes.js"></script>
+<script>
+var P=window.PROGRAMMES,slug=new URLSearchParams(location.search).get('p');if(!P[slug])slug='mba';
+var D=P[slug],$=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+// specialisations
+var specs=[];D.semesters.forEach(function(s){s.forEach(function(u){if(u[5]&&specs.indexOf(u[5])<0)specs.push(u[5])})});
+var spec=specs[0]||'';
+// credits
+var tot=0,core=0,el=0,sp=0,units=0;
+D.semesters.forEach(function(s){s.forEach(function(u){var c=u[2];if(u[4]==='Specialization'){if(u[5]===spec){sp+=c;units++}}else{tot+=0;if(u[4]==='Elective')el+=c;else core+=c;units++}})});
+var credits=core+el+sp,nsem=D.semesters.length;
+document.title=D.short+' | ISBAT Digital University';
+document.querySelector('meta[name=description]').content=D.intro;
+$('stk').textContent=D.short;$('cr').textContent=D.crumb;$('lvl').textContent=D.level+' programme';$('h1').textContent=D.short;$('intro').textContent=D.intro;
+if(D.brochure){$('bro').href=D.brochure;$('bro').hidden=false}
+var b=$('band');b.src='img/'+D.band;b.alt=D.bandAlt;
+var s2=$('side');s2.src='img/'+D.side;s2.alt=D.sideAlt;$('sidecap').textContent=D.sideCap;
+var key=[['Level',D.level],['Length',nsem+' semesters'],['Credits',credits+(specs.length||el?'<small>'+core+' core'+(el?' + '+el+' elective':'')+(sp?' + '+sp+' specialisation':'')+'. <span class="tbc">confirm</span></small>':'')],['Study mode','Online + campus sessions'],['Next intake','<span class="tbc">TBC</span>'],['Fee','<span class="tbc">TBC</span>']];
+if(specs.length)key.splice(2,0,['Specialisations',specs.length+' to choose from']);
+$('key').innerHTML=key.map(function(k){return '<div><dt>'+k[0]+'</dt><dd>'+k[1]+'</dd></div>'}).join('');
+$('ov').innerHTML=D.overview.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+$('who').innerHTML=D.who.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+$('learn').innerHTML=D.learn.map(function(p){return '<p>'+esc(p).replace(/TBC/g,'<span class="tbc">TBC</span>')+'</p>'}).join('');
+$('curp').textContent=specs.length?'Units by semester. The last two semesters depend on the specialisation you choose.':'Every unit, semester by semester.';
+if(specs.length)$('speclink').textContent=' and your specialisation';
+// faq
+var faq=D.faq.concat([['Will my degree be recognised?','Recognition depends on the awarding university and its accreditation. Wording is TBC.'],['How often do I attend campus?','It depends on the programme calendar, which you receive before you start. Frequency is TBC.']]);
+$('faq').innerHTML=faq.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1]).replace(/TBC/g,'<span class="tbc">TBC</span>')+'</p></details>'}).join('');
+$('faqh').textContent='Questions about this programme';
+$('enqh').textContent='Apply for this programme';
+// form select
+Object.keys(P).forEach(function(k){var o=document.createElement('option');o.textContent=P[k].short;o.value=k;if(k===slug)o.selected=true;$('g').appendChild(o)});
+if(specs.length)specs.forEach(function(n){var o=document.createElement('option');o.textContent=n;$('s').appendChild(o)});else $('sw').hidden=true;
+// other
+$('other').innerHTML=Object.keys(P).filter(function(k){return k!==slug}).map(function(k){return '<a href="programme.html?p='+k+'"><small>'+P[k].level+' · '+P[k].semesters.length+' semesters</small><h3>'+esc(P[k].short)+'</h3></a>'}).join('');
+// curriculum
+var sem=1,semsEl=$('sems'),pick=$('specpick'),tb=$('units');
+for(var i=1;i<=nsem;i++){var bt=document.createElement('button');bt.setAttribute('role','tab');bt.textContent='Semester '+i;bt.dataset.s=i;semsEl.appendChild(bt)}
+specs.forEach(function(n){var bt=document.createElement('button');bt.textContent=n;bt.dataset.n=n;pick.appendChild(bt)});
+function render(){
+ semsEl.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected',+x.dataset.s===sem)});
+ var us=D.semesters[sem-1],hasSpec=us.some(function(u){return u[4]==='Specialization'});
+ pick.hidden=!hasSpec;pick.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.n===spec)});
+ var rows=us.filter(function(u){return u[4]!=='Specialization'||u[5]===spec});
+ var t=0;tb.innerHTML=rows.map(function(u){t+=u[2];var cls=u[4]==='Specialization'?' class="sp"':u[4]==='Elective'?' class="el"':'';return '<tr'+cls+'><td class="cd">'+(u[4]==='Specialization'?'':esc(u[0]))+'</td><td>'+esc(u[1])+'</td><td class="cr">'+u[2]+'</td><td class="ty">'+esc(u[3])+'</td></tr>'}).join('');
+ $('semtot').textContent=rows.length+' units, '+t+' credits this semester'+(hasSpec?' (with '+spec+')':'');
+}
+semsEl.addEventListener('click',function(e){if(e.target.dataset.s){sem=+e.target.dataset.s;render()}});
+pick.addEventListener('click',function(e){if(e.target.dataset.n){spec=e.target.dataset.n;render()}});
+render();
+var st=$('stick');new IntersectionObserver(function(en){var on=!en[0].isIntersecting;st.classList.toggle('on',on);st.setAttribute('aria-hidden',!on);st.querySelector('a').tabIndex=on?0:-1},{rootMargin:'-80px 0px 0px 0px'}).observe($('top'));
+$('enq').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(f.website.value)return;if(!f.checkValidity()){f.reportValidity();return}$('ok').style.display='block';f.reset();});
+</script></body></html>

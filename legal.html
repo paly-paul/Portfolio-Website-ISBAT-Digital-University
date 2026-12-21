@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policies | ISBAT Digital University</title>
+<meta name="description" content="Privacy, terms, refund, cookie and academic policies of ISBAT Digital University.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="site.css"></head>
+<body data-nav=""><div id="shell-top"></div>
+<main id="main">
+<div class="w crumb"><a href="index.html">Home</a><span>/</span>Policies<span>/</span><em id="cr" style="font-style:normal"></em></div>
+<div class="pg one"><div class="w"><div><p class="num" style="margin:0">Policy</p><h1 id="h1"></h1><p class="in" id="intro"></p></div></div></div>
+<section style="padding-top:24px"><div class="w pol">
+<nav aria-label="Policies" id="pn"></nav>
+<div class="prose" id="body"></div>
+</div></section>
+</main>
+<div id="shell-foot"></div>
+<script src="programmes.js"></script><script src="shell.js"></script>
+<script>
+var TBC='<span class="tbc">text to be supplied by ISBAT and reviewed by legal counsel</span>';
+var POL={
+ privacy:{t:'Privacy policy',i:'How we collect, use and protect your personal information.',s:['Who we are','What information we collect','How we use it','Who we share it with','How long we keep it','Your rights','Cookies','How to contact us']},
+ terms:{t:'Terms and conditions',i:'The rules for using this website and for applying to study with us.',s:['Using this website','Programmes and enrolment','Fees and payment','Intellectual property','Our responsibilities and limits','Governing law','Changes to these terms']},
+ refunds:{t:'Refund policy',i:'When and how fees can be refunded.',s:['Who can request a refund','Time limits','How to request a refund','How long it takes','Exceptions']},
+ cookies:{t:'Cookie policy',i:'The cookies this website uses and how to control them.',s:['What cookies are','Cookies we use','Third-party cookies','How to manage cookies']},
+ academic:{t:'Academic policies',i:'How admission, assessment and progression work.',s:['Admission and entry requirements','Attendance and participation','Assessment and grading','Progression and completion','Academic integrity','Appeals and complaints','Student conduct']}
+};
+var k=new URLSearchParams(location.search).get('p');if(!POL[k])k='privacy';
+var p=POL[k];
+document.title=p.t+' | ISBAT Digital University';
+document.getElementById('cr').textContent=p.t;document.getElementById('h1').textContent=p.t;document.getElementById('intro').textContent=p.i;
+document.getElementById('pn').innerHTML=Object.keys(POL).map(function(x){return '<a href="legal.html?p='+x+'"'+(x===k?' aria-current="page"':'')+'>'+POL[x].t+'</a>'}).join('');
+document.getElementById('body').innerHTML='<p class="note" style="margin-top:0">Draft outline. Last updated: <span class="tbc">date TBC</span>. The wording below must be written by ISBAT and reviewed by legal counsel before launch.</p>'+p.s.map(function(s){return '<h2>'+s+'</h2><p>'+TBC+'</p>'}).join('');
+</script>
+</body></html>
