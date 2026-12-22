@@ -19,7 +19,7 @@
     '<button class="mbtn" aria-expanded="false" aria-controls="bar">Menu</button></div></header>';
   var foot =
     '<footer><div class="w"><div class="cols">' +
-    '<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online degrees with campus behind them.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>' +
+    '<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online learning with real campus experience.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>' +
     '<div><h4>Programmes</h4><a href="index.html#programmes">Bachelor\'s</a><a href="index.html#programmes">Master\'s</a><a href="certificates.html">Certificates</a></div>' +
     '<div><h4>University</h4><a href="about.html">About</a><a href="about.html#accreditation">Recognition</a><a href="fees.html">Fees &amp; scholarships</a><a href="contact.html">Contact</a></div>' +
     '<div><h4>Legal</h4><a href="legal.html?p=privacy">Privacy</a><a href="legal.html?p=terms">Terms</a><a href="legal.html?p=refunds">Refunds</a><a href="legal.html?p=cookies">Cookies</a><a href="legal.html?p=academic">Academic policies</a></div>' +

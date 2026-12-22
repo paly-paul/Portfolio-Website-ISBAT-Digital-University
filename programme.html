@@ -4,7 +4,7 @@
 <title>Programme | ISBAT Digital University</title>
 <meta name="description" content="">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="site.css">
 <style>
 .crumb{font-size:13px;color:var(--muted);padding:22px 0 0}.crumb a{text-decoration:none}.crumb a:hover{color:var(--accent)}.crumb span{margin:0 8px}
@@ -64,11 +64,17 @@
 <dl class="key" id="key"></dl></div></div>
 <figure class="band"><img id="band" width="1200" height="400" alt="" fetchpriority="high"></figure>
 
+<section id="info" class="alt" hidden><div class="w hub-grid">
+<div><div class="sems" role="tablist" aria-label="Programme information" id="itabs"></div><div id="ipanels"></div></div>
+<aside class="hub"><h2>Apply</h2><dl id="hubdl"></dl><a class="btn hot" href="#enquire">Apply now</a><a class="lnk" href="#enquire">Enquire now</a></aside></div></section>
+
 <section><div class="w two">
 <div class="side"><span class="num">01</span><h2 style="font-size:32px">Overview</h2></div>
 <div class="prose"><div id="ov"></div>
 <h3 style="font-size:22px;margin:28px 0 10px">Who it is for</h3><ul id="who"></ul>
-<p class="note">Entry requirements: <span class="tbc">TBC</span></p></div></div></section>
+<p class="note" id="entry">Entry requirements: <span class="tbc">TBC</span></p></div></div></section>
+
+<div id="mbax"></div>
 
 <section style="background:var(--paper2)"><div class="w two">
 <div class="side"><span class="num">02</span><h2 style="font-size:32px">Curriculum</h2><p id="curp"></p></div>
@@ -91,12 +97,16 @@
 <table class="ft"><thead><tr><th>Item</th><th>Amount</th><th>Notes</th></tr></thead><tbody>
 <tr><th>Programme fee</th><td><span class="tbc">TBC</span></td><td><span class="tbc">what is included TBC</span></td></tr>
 <tr><th>Payment options</th><td colspan="2"><span class="tbc">instalments TBC</span></td></tr>
-<tr><th>Scholarships</th><td colspan="2"><span class="tbc">criteria TBC</span></td></tr></tbody></table>
+<tr><th>Scholarships</th><td colspan="2">Up to 70% <span class="tbc">criteria TBC</span></td></tr></tbody></table>
 <ol class="prose" style="margin:32px 0 0 20px;max-width:60ch"><li>Send an enquiry using the form below.</li><li>An advisor confirms eligibility<span id="speclink"></span>.</li><li>Submit documents and pay the first instalment, with your advisor's help.</li></ol>
 </div></div></section>
 
+<div id="after"></div>
+
 <section id="enquire"><div class="w faq-grid">
 <div><span class="num">05</span><h2 style="font-size:38px;margin-bottom:24px" id="faqh"></h2><div id="faq"></div></div>
+<div class="adv-col"><p class="adv-in" id="aside" hidden></p>
+<div class="adv"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><div><b>Admissions Team</b><span>ISBAT Digital · Here to help</span></div></div>
 <form class="enq" id="enq" novalidate>
 <h2 id="enqh"></h2><p class="sub">Tell us about you and an advisor will contact you. <span class="tbc" style="color:#F59E0B">reply time TBC</span></p>
 <label for="n">Full name</label><input id="n" name="name" autocomplete="name" required>
@@ -107,23 +117,24 @@
 <div id="sw"><label for="s">Specialisation of interest</label><select id="s" name="specialisation"><option value="">Not sure yet</option></select></div>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="ck"><input type="checkbox" required> I agree to be contacted about my enquiry by email, phone or WhatsApp.</label>
-<button class="btn hot" type="submit">Send application enquiry</button><p class="note" style="margin-top:14px">Review prototype: submissions are not saved or sent yet.</p>
+<button class="btn hot" type="submit">Request a call back</button><p class="note" style="margin-top:14px">Review prototype: submissions are not saved or sent yet.</p>
 <div class="ok" id="ok" role="status">Thank you. An advisor will be in touch. (Prototype: nothing was sent.)</div>
-</form></div></section>
+</form></div></div></section>
 
 <section style="background:var(--paper2)"><div class="w"><span class="num">06</span><h2 style="font-size:32px;margin-bottom:24px">Other programmes</h2><div class="other" id="other"></div></div></section>
 </main>
 <footer><div class="w"><div class="cols">
-<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online degrees with campus behind them.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>
+<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online learning with real campus experience.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>
 <div><h4>Programmes</h4><a href="index.html#programmes">Bachelor's</a><a href="index.html#programmes">Master's</a><a href="certificates.html">Certificates</a></div>
 <div><h4>University</h4><a href="about.html#accreditation">Recognition</a><a href="fees.html">Fees</a><a href="contact.html">Contact</a></div>
 <div><h4>Legal</h4><a href="legal.html?p=privacy">Privacy</a><a href="legal.html?p=terms">Terms</a><a href="legal.html?p=refunds">Refunds</a><a href="legal.html?p=cookies">Cookies</a><a href="legal.html?p=academic">Academic policies</a></div>
 </div><p class="cp">© ISBAT Digital University. All rights reserved.</p></div></footer>
 <a class="wa" href="https://wa.me/[WHATSAPP_NUMBER]">WhatsApp us</a>
 <script src="programmes.js"></script>
+<script src="content.js"></script>
 <script>
 var P=window.PROGRAMMES,slug=new URLSearchParams(location.search).get('p');if(!P[slug])slug='mba';
-var D=P[slug],$=function(i){return document.getElementById(i)};
+var C=(window.CONTENT||{})[slug]||{},D=P[slug],$=function(i){return document.getElementById(i)};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 // specialisations
 var specs=[];D.semesters.forEach(function(s){s.forEach(function(u){if(u[5]&&specs.indexOf(u[5])<0)specs.push(u[5])})});
@@ -135,10 +146,10 @@ var credits=core+el+sp,nsem=D.semesters.length;
 document.title=D.short+' | ISBAT Digital University';
 document.querySelector('meta[name=description]').content=D.intro;
 $('stk').textContent=D.short;$('cr').textContent=D.crumb;$('lvl').textContent=D.level+' programme';$('h1').textContent=D.short;$('intro').textContent=D.intro;
-if(D.brochure){$('bro').href=D.brochure;$('bro').hidden=false}
+if(D.brochure){$('bro').href=D.brochure;$('bro').hidden=false;$('bro').textContent='Explore brochure'}
 var b=$('band');b.src='img/'+D.band;b.alt=D.bandAlt;
 var s2=$('side');s2.src='img/'+D.side;s2.alt=D.sideAlt;$('sidecap').textContent=D.sideCap;
-var key=[['Level',D.level],['Length',nsem+' semesters'],['Credits',credits+(specs.length||el?'<small>'+core+' core'+(el?' + '+el+' elective':'')+(sp?' + '+sp+' specialisation':'')+'. <span class="tbc">confirm</span></small>':'')],['Study mode','Online + campus sessions'],['Next intake','<span class="tbc">TBC</span>'],['Fee','<span class="tbc">TBC</span>']];
+var key=[['Level',D.level],['Length',nsem+' semesters'],['Credits',credits+(specs.length||el?'<small>'+core+' core'+(el?' + '+el+' elective':'')+(sp?' + '+sp+' specialisation':'')+'. <span class="tbc">confirm</span></small>':'')],['Study mode','Online + campus sessions'],['Next intake','<span class="tbc">TBC</span>'],['Fee','<span class="tbc">TBC</span>'],['Scholarships','Up to 70%']];
 if(specs.length)key.splice(2,0,['Specialisations',specs.length+' to choose from']);
 $('key').innerHTML=key.map(function(k){return '<div><dt>'+k[0]+'</dt><dd>'+k[1]+'</dd></div>'}).join('');
 $('ov').innerHTML=D.overview.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
@@ -146,11 +157,36 @@ $('who').innerHTML=D.who.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')
 $('learn').innerHTML=D.learn.map(function(p){return '<p>'+esc(p).replace(/TBC/g,'<span class="tbc">TBC</span>')+'</p>'}).join('');
 $('curp').textContent=specs.length?'Units by semester. The last two semesters depend on the specialisation you choose.':'Every unit, semester by semester.';
 if(specs.length)$('speclink').textContent=' and your specialisation';
+// content from content.js
+function chips(a){return '<ul class="chips">'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+function cards(a){return '<div class="cols3">'+a.map(function(x){return '<div class="col"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>'}).join('')+'</div>'}
+function block(title,body,alt){return '<section'+(alt?' class="alt"':'')+'><div class="w"><h2 class="blk">'+title+'</h2>'+body+'</div></section>'}
+if(C.seoTitle){document.title=C.seoTitle;document.querySelector('meta[name=description]').content=C.meta}
+if(C.headline){$('h1').textContent=C.headline;if(C.lead)$('intro').textContent=C.lead}
+if(C.tabs){
+ $('info').hidden=false;$('entry').hidden=true;
+ $('itabs').innerHTML=C.tabs.map(function(x,i){return '<button role="tab" data-i="'+i+'" aria-selected="'+(i===0)+'">'+x[0]+'</button>'}).join('');
+ $('ipanels').innerHTML=C.tabs.map(function(x,i){return '<div class="prose" role="tabpanel"'+(i?' hidden':'')+'><h2 class="sr">'+x[0]+'</h2>'+x[1]+'</div>'}).join('');
+ $('itabs').addEventListener('click',function(e){var i=e.target.dataset.i;if(i===undefined)return;$('itabs').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.i===i)});[].forEach.call($('ipanels').children,function(c,n){c.hidden=n!==+i})});
+ $('hubdl').innerHTML=[['Duration',nsem+' semesters'],['Delivery mode','Online + In-Campus'],['Tuition fees','<span class="tbc">TBC</span>'],['Scholarships','Up to 70%']].map(function(k){return '<div><dt>'+k[0]+'</dt><dd>'+k[1]+'</dd></div>'}).join('');
+}
+var m='';
+if(C.skills)m+=block('Skills you will build',chips(C.skills),false);
+if(C.who)m+=block('One MBA, many starting points','<div class="duo2"><div><h3>Who it is for</h3>'+C.who.map(function(x){return '<h4>'+esc(x[0])+'</h4><p>'+esc(x[1])+'</p>'}).join('')+'</div><div><h3>Results you can expect</h3><ul>'+C.results.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>',true);
+if(C.why)m+=block('Why choose ISBAT for your MBA',cards(C.why),false);
+if(C.stats)m+=block('The numbers behind your MBA','<ul class="stats wide-stats">'+C.stats.map(function(x){return '<li><b>'+x[0]+'</b>'+x[1]+'</li>'}).join('')+'</ul>',true);
+$('mbax').innerHTML=m;
+var a='';
+if(C.network)a+=block('Grow your network and your career',cards(C.network)+'<p class="note">Availability of these services <span class="tbc">to be confirmed</span></p>',false);
+if(C.extra)a+=block(C.extra.title,'<div class="prose"><p>'+esc(C.extra.text)+'</p></div>'+chips(C.extra.list),false);
+$('after').innerHTML=a;
+if(C.who)$('who').previousElementSibling.hidden=$('who').hidden=true;
+if(C.aside){$('aside').textContent=C.aside+' When you are ready, send an enquiry and an advisor will guide your application.';$('aside').hidden=false}
 // faq
-var faq=D.faq.concat([['Will my degree be recognised?','Recognition depends on the awarding university and its accreditation. Wording is TBC.'],['How often do I attend campus?','It depends on the programme calendar, which you receive before you start. Frequency is TBC.']]);
+var faq=C.faq||D.faq.concat([['Will my degree be recognised?','Recognition depends on the awarding university and its accreditation. Wording is TBC.'],['How often do I attend campus?','It depends on the programme calendar, which you receive before you start. Frequency is TBC.']]);
 $('faq').innerHTML=faq.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1]).replace(/TBC/g,'<span class="tbc">TBC</span>')+'</p></details>'}).join('');
 $('faqh').textContent='Questions about this programme';
-$('enqh').textContent='Apply for this programme';
+$('enqh').textContent='Talk to an advisor';
 // form select
 Object.keys(P).forEach(function(k){var o=document.createElement('option');o.textContent=P[k].short;o.value=k;if(k===slug)o.selected=true;$('g').appendChild(o)});
 if(specs.length)specs.forEach(function(n){var o=document.createElement('option');o.textContent=n;$('s').appendChild(o)});else $('sw').hidden=true;
