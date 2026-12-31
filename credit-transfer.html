@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Transfer: From a Free Certificate to a Degree | ISBAT</title>
+<meta name="description" content="See how ISBAT professional certificates are planned to count towards degree units: 15 hours of learning is 1 credit, and each certificate is 2 credits.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@600;700;800&display=swap">
+<link rel="icon" href="img/favicon.png"><link rel="stylesheet" href="site.css"></head>
+<body data-nav="programmes"><div id="shell-top"></div>
+<main id="main">
+<div class="w crumb"><a href="index.html">Home</a><span>/</span><a href="certificates.html">Certificates</a><span>/</span>Credit transfer</div>
+<div class="pg one"><div class="w"><div><p class="num" style="margin:0">Credit transfer</p><h1>From a free certificate to a degree.</h1><p class="in">Learn for free, pass the exam, and the credit you earn is planned to count towards a unit of an ISBAT degree. Here is exactly how.</p>
+<div class="acts"><a class="btn hot" href="certificates.html#register">Start learning free</a><a class="lnk" href="#mapping">See the mapping</a></div></div></div></div>
+<section style="padding-top:24px"><div class="w two">
+<div class="side"><span class="num">01</span><h2 style="font-size:32px">How credits are counted</h2></div>
+<div class="prose"><ul class="cfacts" style="margin:0 0 28px;list-style:none"><li><b>15 hours</b>of learning = 1 credit</li><li><b>30 hours</b>per certificate</li><li><b>2 credits</b>per certificate</li><li><b>USD 50</b>exam, needed for credit</li></ul>
+<p>Every certificate is 30 hours, so it is worth 2 credits. You earn the credit only after you pass the 1-hour exam. Learning without the exam is free, but it does not give a certificate or credit.</p></div></div></section>
+
+<section class="alt" id="mapping"><div class="w two">
+<div class="side"><span class="num">02</span><h2 style="font-size:32px">The mapping</h2><p>One certificate, one degree unit.</p></div>
+<div><table class="ft"><thead><tr><th>Certificate</th><th>Degree unit it maps to</th><th>Credit recognised</th></tr></thead><tbody id="map"></tbody></table>
+<p class="note">Credit values are planned. In every certificate, Module 2 is the module that overlaps directly with the degree unit.</p></div></div></section>
+
+<section><div class="w two">
+<div class="side"><span class="num">03</span><h2 style="font-size:32px">What has to happen</h2></div>
+<div><ol class="steps-l">
+<li><div><h3>Pass the certificate exam</h3><p>Take the 1-hour online exam (USD 50). <span class="tbc">pass mark TBC</span></p></div></li>
+<li><div><h3>Enrol in the degree</h3><p>Talk to an advisor, meet the entry requirements and enrol. <span class="tbc">entry route TBC</span></p></div></li>
+<li><div><h3>ISBAT applies the credit</h3><p>Your advisor confirms the mapping and the credit applied to your record. <span class="tbc">process TBC</span></p></div></li></ol>
+<dl class="ledger" style="margin-top:32px">
+<div><dt>Regulator and university approval</dt><dd>Required before credit is offered <span class="tbc">status TBC</span></dd></div>
+<div><dt>How long a certificate stays valid</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Maximum credit transferable</dt><dd><span class="tbc">TBC</span></dd></div>
+<div><dt>Completing the rest of a 4-credit unit</dt><dd><span class="tbc">TBC</span></dd></div></dl></div></div></section>
+
+<section class="alt"><div class="w faq-grid"><div><span class="num">04</span><h2 style="margin-bottom:24px">Questions, answered</h2><div id="faq"></div></div>
+<div data-enq data-title="Talk to an advisor about credit" data-button="Request a call back" data-programme="certificates"></div></div></section>
+</main>
+<div id="shell-foot"></div>
+<script src="programmes.js"></script><script src="certs.js"></script><script src="shell.js"></script>
+<script>
+var C=window.CERTS,P=window.PROGRAMMES;
+document.getElementById('map').innerHTML=Object.keys(C).map(function(k){var d=C[k];return '<tr><th><a href="certificate.html?c='+k+'" style="text-decoration:none">'+d.title.replace('Certificate in ','')+'</a></th><td>'+d.degreeName+'<br><small>'+d.unit.code+' · '+d.unit.name+' · Semester '+d.unit.sem+' · '+d.unit.credits+' credits</small></td><td>'+d.credit+'</td></tr>'}).join('');
+var F=[['Will my certificate definitely count towards a degree?','Not yet guaranteed. Credit transfer is planned and depends on regulator approval and ISBAT’s credit-transfer policy. The mapping shown here is the intended one.'],['Why is it 2 of 4 credits for most certificates?','A certificate is 30 hours, which is 2 credits. Most of the mapped degree units are 4 credits, so the certificate covers half. The hospitality certificate maps to a 2-credit unit, so it covers it in full.'],['Do I need the exam for credit?','Yes. Credit and the certificate both depend on passing the 1-hour online exam (USD 50).'],['Can I take several certificates?','Yes. Each certificate is mapped to a different unit, so credit from several certificates is possible if they map to your degree. Limits: TBC.'],['Which degree should I look at?','Each certificate page names the degree it maps to. An advisor can also help you choose.']];
+document.getElementById('faq').innerHTML=F.map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1].replace(/TBC/g,'<span class="tbc">TBC</span>')+'</p></details>'}).join('');
+</script></body></html>

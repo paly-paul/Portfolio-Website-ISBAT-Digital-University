@@ -5,7 +5,7 @@
 <meta name="description" content="Programme fees, payment options and scholarships at ISBAT Digital University.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="site.css"></head>
+<link rel="icon" href="img/favicon.png"><link rel="stylesheet" href="site.css"></head>
 <body data-nav="fees"><div id="shell-top"></div>
 <main id="main">
 <div class="w crumb"><a href="index.html">Home</a><span>/</span>Fees &amp; scholarships</div>
@@ -14,7 +14,7 @@
 <figure class="band"><img src="img/library-students.jpg" width="1600" height="1066" alt="Students in a bright hallway checking a laptop and a folder" loading="lazy"></figure>
 <section style="padding-top:56px"><div class="w two">
 <div class="side"><span class="num">01</span><h2 style="font-size:32px">Programme fees</h2></div>
-<div><table class="ft"><thead><tr><th>Programme</th><th>Length</th><th>Fee</th></tr></thead><tbody id="rows"></tbody></table>
+<div><table class="ft"><thead><tr><th>Programme</th><th>Length</th><th>Fee</th></tr></thead><tbody id="rows"></tbody><tbody><tr><th><a href="certificates.html" style="text-decoration:none">Professional certificates (5)</a></th><td>30 hours each</td><td>Learning free<br>Certificate exam USD 50</td></tr></tbody></table>
 <p class="note">Fees are indicative until confirmed by the university. <span class="tbc">effective date TBC</span></p></div></div></section>
 
 <section class="alt"><div class="w two">
@@ -44,7 +44,7 @@
 <section class="cta"><div class="w"><h2>Not sure what you can afford? Ask an advisor.</h2><div style="display:flex;gap:28px;align-items:center"><a class="btn" href="contact.html#enquire">Talk to an advisor</a></div></div></section>
 </main>
 <div id="shell-foot"></div>
-<script src="programmes.js"></script><script src="shell.js"></script>
+<script src="programmes.js"></script><script src="certs.js"></script><script src="shell.js"></script>
 <script>
 document.getElementById('rows').innerHTML=Object.keys(window.PROGRAMMES).map(function(k){var p=window.PROGRAMMES[k];return '<tr><th><a href="programme.html?p='+k+'" style="text-decoration:none">'+p.short+'</a></th><td>'+p.semesters.length+' semesters</td><td><span class="tbc">TBC</span></td></tr>'}).join('')+'<tr><th>Certificate programmes</th><td><span class="tbc">TBC</span></td><td><span class="tbc">TBC</span></td></tr>';
 </script>

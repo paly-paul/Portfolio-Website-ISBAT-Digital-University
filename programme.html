@@ -5,7 +5,7 @@
 <meta name="description" content="">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="icon" href="img/favicon.png"><link rel="stylesheet" href="site.css">
 <style>
 .crumb{font-size:13px;color:var(--muted);padding:22px 0 0}.crumb a{text-decoration:none}.crumb a:hover{color:var(--accent)}.crumb span{margin:0 8px}
 .ph-head{padding:28px 0 56px}
@@ -51,7 +51,7 @@
 <div class="stick" id="stick" aria-hidden="true"><div class="w"><b id="stk"></b><a class="btn" href="#enquire" tabindex="-1">Apply now</a></div></div>
 <div class="util"><div class="w"><a href="#">Student Login</a><a href="contact.html">Contact</a></div></div>
 <header class="main"><div class="w bar" id="bar">
-<a class="mark" href="index.html"><b>ISBAT</b><span>Digital University</span></a>
+<a class="mark" href="index.html"><img src="img/isbat-digital-logo.png" alt="ISBAT Digital University" width="108" height="56"></a>
 <nav aria-label="Main"><a href="index.html#programmes" aria-current="page">Programmes</a><a href="how-it-works.html">How it works</a><a href="fees.html">Fees &amp; scholarships</a><a href="about.html">About</a></nav>
 <a class="btn hot" href="#enquire">Apply now</a>
 <button class="mbtn" aria-expanded="false" aria-controls="bar" onclick="var b=document.getElementById('bar');this.setAttribute('aria-expanded',b.classList.toggle('open'))">Menu</button>
@@ -102,6 +102,7 @@
 </div></div></section>
 
 <div id="after"></div>
+<div id="certnudge"></div>
 
 <section id="enquire"><div class="w faq-grid">
 <div><span class="num">05</span><h2 style="font-size:38px;margin-bottom:24px" id="faqh"></h2><div id="faq"></div></div>
@@ -124,7 +125,7 @@
 <section style="background:var(--paper2)"><div class="w"><span class="num">06</span><h2 style="font-size:32px;margin-bottom:24px">Other programmes</h2><div class="other" id="other"></div></div></section>
 </main>
 <footer><div class="w"><div class="cols">
-<div><a class="mark" href="index.html" style="padding:0"><b>ISBAT</b><span>Digital University</span></a><p style="margin-top:16px;color:var(--muted)">Online learning with real campus experience.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>
+<div><a class="mark" href="index.html" style="padding:0"><img src="img/isbat-digital-logo.png" alt="ISBAT Digital University" width="108" height="56"></a><p style="margin-top:16px;color:var(--muted)">Online learning with real campus experience.</p><p style="margin-top:10px"><span class="tbc">address, email, phone TBC</span></p></div>
 <div><h4>Programmes</h4><a href="index.html#programmes">Bachelor's</a><a href="index.html#programmes">Master's</a><a href="certificates.html">Certificates</a></div>
 <div><h4>University</h4><a href="about.html#accreditation">Recognition</a><a href="fees.html">Fees</a><a href="contact.html">Contact</a></div>
 <div><h4>Legal</h4><a href="legal.html?p=privacy">Privacy</a><a href="legal.html?p=terms">Terms</a><a href="legal.html?p=refunds">Refunds</a><a href="legal.html?p=cookies">Cookies</a><a href="legal.html?p=academic">Academic policies</a></div>
@@ -132,6 +133,7 @@
 <a class="wa" href="https://wa.me/[WHATSAPP_NUMBER]">WhatsApp us</a>
 <script src="programmes.js"></script>
 <script src="content.js"></script>
+<script src="certs.js"></script>
 <script>
 var P=window.PROGRAMMES,slug=new URLSearchParams(location.search).get('p');if(!P[slug])slug='mba';
 var C=(window.CONTENT||{})[slug]||{},D=P[slug],$=function(i){return document.getElementById(i)};
@@ -180,6 +182,8 @@ var a='';
 if(C.network)a+=block('Grow your network and your career',cards(C.network)+'<p class="note">Availability of these services <span class="tbc">to be confirmed</span></p>',false);
 if(C.extra)a+=block(C.extra.title,'<div class="prose"><p>'+esc(C.extra.text)+'</p></div>'+chips(C.extra.list),false);
 $('after').innerHTML=a;
+var cs=Object.keys(window.CERTS||{}).filter(function(k){return window.CERTS[k].degree===slug}).map(function(k){return window.CERTS[k]});
+if(cs.length){$('certnudge').innerHTML='<section><div class="w"><div class="nudge"><div><h3>Start with a free certificate</h3><p>'+cs.map(function(c){return '<a class="lnk" href="certificate.html?c='+c.slug+'">'+esc(c.short)+'</a>'}).join(' &nbsp; ')+'</p><p style="margin-top:8px">Learn free online in 30 hours. Pass the USD 50 exam and the credit ('+esc(cs[0].credit)+(cs.length>1?', per certificate':'')+') is planned to count towards this degree. <a class="lnk" href="credit-transfer.html">How it works</a></p></div><a class="btn" href="certificates.html#register">Start learning free</a></div></div></section>'}
 if(C.who)$('who').previousElementSibling.hidden=$('who').hidden=true;
 if(C.aside){$('aside').textContent=C.aside+' When you are ready, send an enquiry and an advisor will guide your application.';$('aside').hidden=false}
 // faq
